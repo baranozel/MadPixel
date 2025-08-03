@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MadPixel</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <h1>MadPixel</h1>
+  <div id="userCountDisplay">Aktif kullanıcı: ...</div>
+
+  <div id="usernameModal">
+    <div>
+      <label for="usernameInput">Kullanıcı Adınız:</label>
+      <input type="text" id="usernameInput" placeholder="örn. baran" />
+      <button id="startButton">Başla</button>
+    </div>
+  </div>
+
+  <div id="usernameDisplay" style="display: none;">
+    <span>Kullanıcı adınız: <strong id="currentUsername"></strong></span>
+    <button id="changeUsernameBtn">Değiştir</button>
+  </div>
+
+  <div id="cooldown"></div>
+
+  <div id="palette"></div>
+
+  <div id="grid"></div>
+  <div id="tooltip"></div>
+  <div><h1>justmad.art</h1></div>
+  <div><h3>Baki Baran Özel</h3></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
